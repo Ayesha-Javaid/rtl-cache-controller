@@ -1,5 +1,5 @@
 
-module cache_address_decoder (
+module address_decoder (
     input  logic [31:0] address,
 
     output logic [20:0] tag,

@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,uvm,,,,,,
+C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/address_decoder.sv,1797231338,systemVerilog,,C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_address_decoder.sv,,cache_address_decoder,,uvm,../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_address_decoder.sv,1797231403,systemVerilog,,,,tb_address_decoder,,uvm,../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,

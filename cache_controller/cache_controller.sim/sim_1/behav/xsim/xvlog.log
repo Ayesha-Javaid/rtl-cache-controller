@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/address_decoder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_address_decoder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_address_decoder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_address_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
