@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_address_decoder_behav/xsimk.exe -simmode gui -wdb tb_address_decoder_behav.wdb -simrunnum 0 -socket 61475
+Design successfully loaded
+Design Loading Memory Usage: 11132 KB (Peak: 11132 KB)
+Design Loading CPU Usage: 92 ms
+Simulation completed
+Simulation Memory Usage: 11796 KB (Peak: 11796 KB)
+Simulation CPU Usage: 202 ms
