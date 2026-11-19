@@ -2,8 +2,10 @@
 sv xil_defaultlib  --include "../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../../rtl/cache_tag_array.sv" \
 "../../../../../rtl/address_decoder.sv" \
+"../../../../../rtl/cache_tag_comparator.sv" \
 "../../../../../tb/tb_address_decoder.sv" \
 "../../../../../tb/tb_cache_tag_array.sv" \
+"../../../../../tb/tb_cache_tag_comparator.sv" \
 
 # compile glbl module
 verilog xil_defaultlib "glbl.v"
