@@ -28,3 +28,15 @@ module cache_lookup_datapath #(
     output logic cache_hit,
     output logic cache_miss
 );
+
+
+
+
+  // 1. Address decoder
+    cache_address_decoder decoder (
+        .address(lookup_address),
+        .tag(requested_tag),
+        .set_index(set_index),
+        .word_offset(word_offset),
+        .byte_offset(byte_offset)
+    );
