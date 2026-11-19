@@ -29,7 +29,12 @@ module cache_lookup_datapath #(
     output logic cache_miss
 );
 
+    // Internal tag-array outputs
+    logic [TAG_WIDTH-1:0] stored_tag_way0;
+    logic [TAG_WIDTH-1:0] stored_tag_way1;
 
+    logic valid_way0;
+    logic valid_way1;
 
 
   // 1. Address decoder
@@ -40,3 +45,4 @@ module cache_lookup_datapath #(
         .word_offset(word_offset),
         .byte_offset(byte_offset)
     );
+endmodule
