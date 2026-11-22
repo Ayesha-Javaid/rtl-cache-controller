@@ -8,7 +8,7 @@ module tb_address_decoder;
     logic [1:0]  word_offset;
     logic [1:0]  byte_offset;
 
-    cache_address_decoder DUT (
+    address_decoder DUT (
         .address(address),
         .tag(tag),
         .set_index(set_index),

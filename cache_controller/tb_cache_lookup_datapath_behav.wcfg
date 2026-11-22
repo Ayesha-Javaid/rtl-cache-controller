@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_cache_lookup_datapath_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_cache_lookup_datapath" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="30,883 ps"></ZoomStartTime>
+      <ZoomEndTime time="34,059 ps"></ZoomEndTime>
+      <Cursor1Time time="30,561 ps"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="276"></NameColumnWidth>
+      <ValueColumnWidth column_width="120"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="15" />
+   <wvobject fp_name="/tb_cache_lookup_datapath/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/lookup_address" type="array">
+      <obj_property name="ElementShortName">lookup_address[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lookup_address[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/tag_write_enable" type="logic">
+      <obj_property name="ElementShortName">tag_write_enable</obj_property>
+      <obj_property name="ObjectShortName">tag_write_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/tag_write_way" type="logic">
+      <obj_property name="ElementShortName">tag_write_way</obj_property>
+      <obj_property name="ObjectShortName">tag_write_way</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/tag_write_index" type="array">
+      <obj_property name="ElementShortName">tag_write_index[6:0]</obj_property>
+      <obj_property name="ObjectShortName">tag_write_index[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/tag_write_tag" type="array">
+      <obj_property name="ElementShortName">tag_write_tag[20:0]</obj_property>
+      <obj_property name="ObjectShortName">tag_write_tag[20:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/requested_tag" type="array">
+      <obj_property name="ElementShortName">requested_tag[20:0]</obj_property>
+      <obj_property name="ObjectShortName">requested_tag[20:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/set_index" type="array">
+      <obj_property name="ElementShortName">set_index[6:0]</obj_property>
+      <obj_property name="ObjectShortName">set_index[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/word_offset" type="array">
+      <obj_property name="ElementShortName">word_offset[1:0]</obj_property>
+      <obj_property name="ObjectShortName">word_offset[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/byte_offset" type="array">
+      <obj_property name="ElementShortName">byte_offset[1:0]</obj_property>
+      <obj_property name="ObjectShortName">byte_offset[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/hit_way0" type="logic">
+      <obj_property name="ElementShortName">hit_way0</obj_property>
+      <obj_property name="ObjectShortName">hit_way0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/hit_way1" type="logic">
+      <obj_property name="ElementShortName">hit_way1</obj_property>
+      <obj_property name="ObjectShortName">hit_way1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/cache_hit" type="logic">
+      <obj_property name="ElementShortName">cache_hit</obj_property>
+      <obj_property name="ObjectShortName">cache_hit</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cache_lookup_datapath/cache_miss" type="logic">
+      <obj_property name="ElementShortName">cache_miss</obj_property>
+      <obj_property name="ObjectShortName">cache_miss</obj_property>
+   </wvobject>
+</wave_config>

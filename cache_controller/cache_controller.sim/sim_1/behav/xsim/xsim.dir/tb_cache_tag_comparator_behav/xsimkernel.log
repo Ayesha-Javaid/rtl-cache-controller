@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_cache_tag_comparator_behav/xsimk.exe -simmode gui -wdb tb_cache_tag_comparator_behav.wdb -simrunnum 0 -socket 62768
+Design successfully loaded
+Design Loading Memory Usage: 11180 KB (Peak: 11180 KB)
+Design Loading CPU Usage: 77 ms
+Simulation completed
+Simulation Memory Usage: 11844 KB (Peak: 11844 KB)
+Simulation CPU Usage: 108 ms

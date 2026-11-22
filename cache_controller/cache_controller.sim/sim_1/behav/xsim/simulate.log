@@ -1,7 +1,9 @@
 Time resolution is 1 ps
-TEST 1 PASSED: Hit in Way 0
-TEST 2 PASSED: Hit in Way 1
+TEST 1 PASSED: Way 0 hit
+TEST 2 PASSED: Way 1 hit and offsets
 TEST 3 PASSED: Cache miss
-TEST 4 PASSED: Invalid entry rejected
-All cache tag comparator tests passed!
-$finish called at time : 50 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_tag_comparator.sv" Line 107
+TEST 4 PASSED: Empty set miss
+--------------------------------
+ALL CACHE LOOKUP TESTS PASSED!
+--------------------------------
+$finish called at time : 34 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_lookup_datapath.sv" Line 172

@@ -38,7 +38,7 @@ module cache_lookup_datapath #(
 
 
     // 1. Address decoder
-    cache_address_decoder decoder (
+    address_decoder decoder (
         .address(lookup_address),
         .tag(requested_tag),
         .set_index(set_index),
