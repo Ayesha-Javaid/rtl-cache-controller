@@ -146,3 +146,33 @@ The main objectives of this project are:
 - Evaluate the design through synthesis and resource analysis.
 
 
+Cache Lookup Datapath
+
+The address decoder, tag array, and tag comparator have been integrated into a single cache lookup datapath.
+
+The datapath accepts a 32-bit lookup address and performs the following operations:
+
+Extracts the tag, set index, word offset, and byte offset.
+
+Reads the corresponding set from both ways of the tag array.
+
+Retrieves the stored tags and valid bits.
+
+Compares the requested tag against both stored tags.
+
+Generates individual way-hit signals and an overall cache hit/miss result.
+
+A temporary tag-write interface is provided to preload cache entries for verification. This will eventually be replaced by the cache refill mechanism.
+
+Integration verification:
+
+Way 0 hit detection: Passed.
+
+Way 1 hit detection: Passed.
+
+Cache miss detection: Passed.
+
+Invalid/empty set miss detection: Passed.
+
+Word and byte offset extraction: Passed.
+
