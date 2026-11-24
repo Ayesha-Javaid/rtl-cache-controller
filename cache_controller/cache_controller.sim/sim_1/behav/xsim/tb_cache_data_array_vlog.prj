@@ -4,10 +4,12 @@ sv xil_defaultlib  --include "../../../../../../../../../AMDDesignTools/2025.2/V
 "../../../../../rtl/address_decoder.sv" \
 "../../../../../rtl/cache_tag_comparator.sv" \
 "../../../../../rtl/cache_lookup_datapath.sv" \
+"../../../../../rtl/cache_data_array.sv" \
 "../../../../../tb/tb_address_decoder.sv" \
 "../../../../../tb/tb_cache_tag_array.sv" \
 "../../../../../tb/tb_cache_tag_comparator.sv" \
 "../../../../../tb/tb_cache_lookup_datapath.sv" \
+"../../../../../tb/tb_cache_data_array.sv" \
 
 # compile glbl module
 verilog xil_defaultlib "glbl.v"

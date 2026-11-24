@@ -1,4 +1,4 @@
-Running: xsim.dir/tb_cache_lookup_datapath_behav/xsimk.exe -simmode gui -wdb tb_cache_lookup_datapath_behav.wdb -simrunnum 0 -socket 50798
+Running: xsim.dir/tb_cache_lookup_datapath_behav/xsimk.exe -simmode gui -wdb tb_cache_lookup_datapath_behav.wdb -simrunnum 0 -socket 56254
 Design successfully loaded
-Design Loading Memory Usage: 11200 KB (Peak: 11200 KB)
+Design Loading Memory Usage: 11196 KB (Peak: 11196 KB)
 Design Loading CPU Usage: 93 ms
