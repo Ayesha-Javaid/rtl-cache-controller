@@ -5,11 +5,11 @@ SW Build: 6299465 on Fri Nov 14 19:35:11 GMT 2025
 IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
 IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
 
-Process ID (PID): 14348
+Process ID (PID): 16016
 License: Customer
 Mode: GUI Mode
 
-Current time: 	Wed Dec 16 11:25:42 PKT 2026
+Current time: 	Wed Dec 16 15:50:45 PKT 2026
 Time zone: 	Pakistan Standard Time (Asia/Karachi)
 
 OS: Windows 11
@@ -52,13 +52,13 @@ Vivado layouts directory: C:/Users/ayesha.javaid/AppData/Roaming/Xilinx/Vivado/2
 PlanAhead jar file: 	C:/AMDDesignTools/2025.2/Vivado/lib/classes/planAhead.jar
 Vivado log file: 	C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/vivado.log
 Vivado journal file: 	C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/vivado.jou
-Engine tmp dir: 	C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/.Xil/Vivado-14348-EE-109744DT
+Engine tmp dir: 	C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/.Xil/Vivado-16016-EE-109744DT
 Non-Default Parameters:	[]
 
 Xilinx & AMD Environment Variables
 --------------------------------------------------------------------------------------------
 RDI_APPROOT: C:/AMDDesignTools/2025.2/Vivado
-RDI_ARGS:  -gui_launcher_event rodinguilauncherevent12304 "C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.xpr"
+RDI_ARGS:  -gui_launcher_event rodinguilauncherevent15924 "C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.xpr"
 RDI_ARGS_FUNCTION: RDI_EXEC_DEFAULT
 RDI_BASEROOT: C:/AMDDesignTools/2025.2
 RDI_BINDIR: C:/AMDDesignTools/2025.2/Vivado/bin
@@ -86,7 +86,7 @@ RDI_PYTHON3_VERSION: 3.13.0
 RDI_PYTHONHOME: C:/AMDDesignTools/2025.2/Vivado\tps\win64\python-3.13.0
 RDI_PYTHONPATH: C:/AMDDesignTools/2025.2/Vivado\tps\win64\python-3.13.0;C:/AMDDesignTools/2025.2/Vivado\tps\win64\python-3.13.0\bin;C:/AMDDesignTools/2025.2/Vivado\tps\win64\python-3.13.0\lib;C:/AMDDesignTools/2025.2/Vivado\tps\win64\python-3.13.0\lib\site-packages
 RDI_PYTHON_LD_LIBPATH: C:/AMDDesignTools/2025.2/Vivado\tps\win64\python-3.13.0\lib
-RDI_SESSION_INFO: C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller:EE-109744DT-16-12-2026_11-25-22.40
+RDI_SESSION_INFO: C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller:EE-109744DT-16-12-2026_15-50-27.90
 RDI_SHARED_DATA: C:/AMDDesignTools/SharedData/2025.2/data
 RDI_TPS_ROOT: C:/AMDDesignTools/2025.2/Vivado/tps/win64
 RDI_USE_JDK21: True
@@ -104,7 +104,7 @@ _RDI_CWD: C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller
 
 GUI allocated memory:	812 MB
 GUI max memory:		6,144 MB
-Engine allocated memory: 1,001 MB
+Engine allocated memory: 952 MB
 
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
@@ -137,13 +137,14 @@ Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // TclEventType: PROJECT_DASHBOARD_GADGET_NEW
 // TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
 // TclEventType: PROJECT_NEW
-// [GUI Memory]: 75 MB (+76334kb) [00:00:12]
-// [Engine Memory]: 957 MB (+852109kb) [00:00:12]
-// [GUI Memory]: 134 MB (+58031kb) [00:00:13]
-// WARNING: HEventQueue.dispatchEvent() is taking  1932 ms.
+// [GUI Memory]: 84 MB (+85926kb) [00:00:12]
+// [Engine Memory]: 964 MB (+859367kb) [00:00:12]
+// [GUI Memory]: 137 MB (+50515kb) [00:00:13]
+// WARNING: HEventQueue.dispatchEvent() is taking  1924 ms.
 // Tcl Message: open_project C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.xpr 
 // Tcl Message: INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.gen/sources_1'. 
 // Tcl Message: Scanning sources... Finished scanning sources 
 // Tcl Message: INFO: [Common 17-14] Message 'Board 49-26' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. 
 // Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2025.2/Vivado/data/ip'. 
-// HMemoryUtils.trashcanNow. Engine heap size: 1,005 MB. GUI used memory: 72 MB. Current time: 12/16/26, 11:25:42 AM PKT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,011 MB. GUI used memory: 73 MB. Current time: 12/16/26, 3:50:47 PM PKT
+// [Engine Memory]: 1,018 MB (+6161kb) [00:00:14]
