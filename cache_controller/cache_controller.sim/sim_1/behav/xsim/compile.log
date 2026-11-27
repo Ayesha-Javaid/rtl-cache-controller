@@ -1,4 +1,4 @@
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_data_selector.sv" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module cache_data_selector
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_data_selector.sv" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module tb_cache_data_selector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_lru.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_lru
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_lru.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_lru

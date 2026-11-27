@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+TEST 1 PASSED: Initial victim is Way 0
+TEST 2 PASSED: Way 1 becomes LRU
+TEST 3 PASSED: Way 0 becomes LRU
+TEST 4 PASSED: Set 10 remains independent
+TEST 5 PASSED: Set 10 updated correctly
+TEST 6 PASSED: Set 5 state preserved
+----------------------------------------
+ALL LRU TESTS PASSED!
+----------------------------------------
+$finish called at time : 72 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_lru.sv" Line 147

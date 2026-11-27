@@ -6,6 +6,8 @@ sv xil_defaultlib  --include "../../../../../../../../../AMDDesignTools/2025.2/V
 "../../../../../rtl/cache_lookup_datapath.sv" \
 "../../../../../rtl/cache_data_array.sv" \
 "../../../../../rtl/cache_data_selector.sv" \
+"../../../../../tb/tb_cache_lru.sv" \
+"../../../../../rtl/cache_lru.sv" \
 "../../../../../tb/tb_address_decoder.sv" \
 "../../../../../tb/tb_cache_tag_array.sv" \
 "../../../../../tb/tb_cache_tag_comparator.sv" \
