@@ -231,3 +231,1106 @@ $finish called at time : 91 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-cont
 INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_cache_refill_engine_behav' loaded.
 INFO: [USF-XSim-97] XSim simulation ran for 1000ns
 launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:13 . Memory (MB): peak = 1699.559 ; gain = 34.887
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close [ open C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_installer.sv w ]
+add_files C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_installer.sv
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_installer.sv w ]
+add_files -fileset sim_1 C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_installer.sv
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+set_property top cache_refill_installer [current_fileset]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+set_property top tb_cache_refill_installer [get_filesets sim_1]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+ERROR: [Common 17-39] 'set_property' failed due to earlier errors.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Thu Dec 17 16:43:03 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_cache_refill_installer'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/AMDDesignTools/2025.2/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_cache_refill_installer' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-100] Fetching design files from 'sources_1'...(this may take a while)...
+INFO: [USF-XSim-101] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj tb_cache_refill_installer_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_installer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_refill_installer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_installer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_refill_installer
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_installer_behav xil_defaultlib.tb_cache_refill_installer xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_installer_behav xil_defaultlib.tb_cache_refill_installer xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.cache_refill_installer
+Compiling module xil_defaultlib.tb_cache_refill_installer
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_cache_refill_installer_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_cache_refill_installer_behav -key {Behavioral:sim_1:Functional:tb_cache_refill_installer} -tclbatch {tb_cache_refill_installer.tcl} -view {C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg
+WARNING: Simulation object /tb_cache_lookup_datapath/clk was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/rst was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/lookup_address was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_enable was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_way was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/requested_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/set_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/word_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/byte_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way0 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way1 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_hit was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_miss was not found in the design.
+source tb_cache_refill_installer.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+TEST 1 PASSED: No installation without refill
+TEST 2 PASSED: Tag and set index decoded
+TEST 3 PASSED: Tag and data target the same location
+TEST 4 PASSED: Full 128-bit line forwarded
+TEST 5 PASSED: Installed Way 0 becomes MRU
+TEST 6 PASSED: Way 1 installation controls
+TEST 7 PASSED: Installation disabled during reset
+ALL CACHE REFILL INSTALLER TESTS PASSED!
+$finish called at time : 24 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_installer.sv" Line 160
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_cache_refill_installer_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 1708.055 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_integration.sv w ]
+add_files -fileset sim_1 C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_integration.sv
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+set_property top tb_cache_refill_integration [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Thu Dec 17 16:44:50 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_cache_refill_integration'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/AMDDesignTools/2025.2/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_cache_refill_integration' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-100] Fetching design files from 'sources_1'...(this may take a while)...
+INFO: [USF-XSim-101] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj tb_cache_refill_integration_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_integration.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_refill_integration
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_integration_behav xil_defaultlib.tb_cache_refill_integration xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_integration_behav xil_defaultlib.tb_cache_refill_integration xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.tb_cache_refill_integration
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_cache_refill_integration_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_cache_refill_integration_behav -key {Behavioral:sim_1:Functional:tb_cache_refill_integration} -tclbatch {tb_cache_refill_integration.tcl} -view {C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg
+WARNING: Simulation object /tb_cache_lookup_datapath/clk was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/rst was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/lookup_address was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_enable was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_way was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/requested_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/set_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/word_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/byte_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way0 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way1 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_hit was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_miss was not found in the design.
+source tb_cache_refill_integration.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_cache_refill_integration_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 1708.055 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Thu Dec 17 16:45:35 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_cache_refill_integration'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/AMDDesignTools/2025.2/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_cache_refill_integration' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-100] Fetching design files from 'sources_1'...(this may take a while)...
+INFO: [USF-XSim-101] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+"xvlog --incr --relax -L uvm -prj tb_cache_refill_integration_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_tag_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_tag_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/address_decoder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module address_decoder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_tag_comparator.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_tag_comparator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_lookup_datapath.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_lookup_datapath
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_data_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_data_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_data_selector.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_data_selector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_lru.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_lru
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_lru.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_lru
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_engine.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_refill_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_installer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_refill_installer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_address_decoder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_address_decoder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_tag_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_tag_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_tag_comparator.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_tag_comparator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_lookup_datapath.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_lookup_datapath
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_data_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_data_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_data_selector.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_data_selector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_controller.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_engine.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_refill_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_installer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_refill_installer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_integration.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_refill_integration
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+ERROR: [USF-XSim-62] 'compile' step failed with error(s) while executing 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim/compile.bat' script. Please check that the file has the correct 'read/write/execute' permissions and the Tcl console output for any other possible errors or warnings.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Thu Dec 17 16:45:52 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_cache_refill_integration'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/AMDDesignTools/2025.2/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_cache_refill_integration' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-100] Fetching design files from 'sources_1'...(this may take a while)...
+INFO: [USF-XSim-101] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj tb_cache_refill_integration_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_integration_behav xil_defaultlib.tb_cache_refill_integration xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_integration_behav xil_defaultlib.tb_cache_refill_integration xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_tag_array.sv" Line 2. Module cache_tag_array doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_data_array.sv" Line 2. Module cache_data_array doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_tag_comparator.sv" Line 2. Module cache_tag_comparator doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.cache_refill_installer
+Compiling module xil_defaultlib.cache_tag_array
+Compiling module xil_defaultlib.cache_data_array
+Compiling module xil_defaultlib.cache_lru
+Compiling module xil_defaultlib.cache_tag_comparator
+Compiling module xil_defaultlib.tb_cache_refill_integration
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_cache_refill_integration_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_cache_refill_integration_behav -key {Behavioral:sim_1:Functional:tb_cache_refill_integration} -tclbatch {tb_cache_refill_integration.tcl} -view {C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg
+WARNING: Simulation object /tb_cache_lookup_datapath/clk was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/rst was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/lookup_address was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_enable was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_way was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/requested_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/set_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/word_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/byte_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way0 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way1 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_hit was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_miss was not found in the design.
+source tb_cache_refill_integration.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+TEST 1 PASSED: Way 0 tag, valid bit and data installed
+TEST 2 PASSED: Installed Way 0 produces a cache hit
+TEST 3 PASSED: Way 1 selected as next victim
+TEST 4 PASSED: Way 1 installed independently
+TEST 5 PASSED: Way 0 preserved after Way 1 install
+TEST 6 PASSED: Installed Way 1 produces a cache hit
+TEST 7 PASSED: Way 0 selected as next victim
+ALL CACHE REFILL INTEGRATION TESTS PASSED!
+$finish called at time : 61 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_integration.sv" Line 265
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_cache_refill_integration_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1708.055 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+INFO: [Common 17-14] Message 'filemgmt 56-199' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_tag_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_integration.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_selector.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_installer.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\rtl\cache_data_array.sv:]
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Thu Dec 17 16:48:15 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_cache_refill_integration'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/AMDDesignTools/2025.2/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_cache_refill_integration' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-100] Fetching design files from 'sources_1'...(this may take a while)...
+INFO: [USF-XSim-101] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj tb_cache_refill_integration_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_tag_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_tag_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/address_decoder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module address_decoder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_tag_comparator.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_tag_comparator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_lookup_datapath.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_lookup_datapath
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_data_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_data_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_data_selector.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_data_selector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_lru.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_lru
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_lru.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_lru
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_engine.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_refill_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_installer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_refill_installer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_address_decoder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_address_decoder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_tag_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_tag_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_tag_comparator.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_tag_comparator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_lookup_datapath.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_lookup_datapath
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_data_array.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_data_array
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_data_selector.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_data_selector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_controller.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_engine.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_refill_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_installer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_refill_installer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_integration.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_refill_integration
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_integration_behav xil_defaultlib.tb_cache_refill_integration xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_integration_behav xil_defaultlib.tb_cache_refill_integration xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_tag_array.sv" Line 2. Module cache_tag_array doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_data_array.sv" Line 2. Module cache_data_array doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/ayesha.javaid/git/rtl-cache-controller/rtl/cache_tag_comparator.sv" Line 2. Module cache_tag_comparator doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.cache_refill_installer
+Compiling module xil_defaultlib.cache_tag_array
+Compiling module xil_defaultlib.cache_data_array
+Compiling module xil_defaultlib.cache_lru
+Compiling module xil_defaultlib.cache_tag_comparator
+Compiling module xil_defaultlib.tb_cache_refill_integration
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_cache_refill_integration_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_cache_refill_integration_behav -key {Behavioral:sim_1:Functional:tb_cache_refill_integration} -tclbatch {tb_cache_refill_integration.tcl} -view {C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg
+WARNING: Simulation object /tb_cache_lookup_datapath/clk was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/rst was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/lookup_address was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_enable was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_way was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/requested_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/set_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/word_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/byte_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way0 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way1 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_hit was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_miss was not found in the design.
+source tb_cache_refill_integration.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+TEST 1 PASSED: Way 0 tag, valid bit and data installed
+TEST 2 PASSED: Installed Way 0 produces a cache hit
+TEST 3 PASSED: Way 1 selected as next victim
+TEST 4 PASSED: Way 1 installed independently
+TEST 5 PASSED: Way 0 preserved after Way 1 install
+TEST 6 PASSED: Installed Way 1 produces a cache hit
+TEST 7 PASSED: Way 0 selected as next victim
+ALL CACHE REFILL INTEGRATION TESTS PASSED!
+$finish called at time : 61 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_integration.sv" Line 268
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_cache_refill_integration_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 1708.055 ; gain = 0.000

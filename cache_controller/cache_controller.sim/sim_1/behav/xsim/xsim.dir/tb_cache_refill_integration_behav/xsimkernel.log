@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_cache_refill_integration_behav/xsimk.exe -simmode gui -wdb tb_cache_refill_integration_behav.wdb -simrunnum 0 -socket 55986
+Design successfully loaded
+Design Loading Memory Usage: 11180 KB (Peak: 11180 KB)
+Design Loading CPU Usage: 77 ms
