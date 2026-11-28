@@ -1,11 +1,15 @@
 Time resolution is 1 ps
-TEST 1 PASSED: Initial victim is Way 0
-TEST 2 PASSED: Way 1 becomes LRU
-TEST 3 PASSED: Way 0 becomes LRU
-TEST 4 PASSED: Set 10 remains independent
-TEST 5 PASSED: Set 10 updated correctly
-TEST 6 PASSED: Set 5 state preserved
+TEST 1A PASSED: CPU address captured
+TEST 1B PASSED: Way 0 access updates LRU
+TEST 1C PASSED: Hit response generated
+TEST 2A PASSED: Cache miss detected
+TEST 2B PASSED: Invalid Way 1 selected
+TEST 2C PASSED: Refilled Way 1 updates LRU
+TEST 2D PASSED: Miss request completed
+TEST 3A PASSED: Full-set miss detected
+TEST 3B PASSED: LRU selects Way 0
+TEST 3C PASSED: Eviction/refill request completed
 ----------------------------------------
-ALL LRU TESTS PASSED!
+ALL CACHE CONTROLLER TESTS PASSED!
 ----------------------------------------
-$finish called at time : 72 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/tb/tb_cache_lru.sv" Line 147
+$finish called at time : 136 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_controller.sv" Line 270
