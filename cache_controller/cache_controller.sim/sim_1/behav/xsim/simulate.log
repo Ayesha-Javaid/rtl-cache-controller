@@ -1,8 +1,10 @@
 Time resolution is 1 ps
-TEST 1 PASSED: Request address aligned correctly
-TEST 2 PASSED: Request held during memory stall
-TEST 3 PASSED: Engine waiting for memory response
-TEST 4 PASSED: Refill data and address captured
-TEST 5 PASSED: Engine returned to idle
-ALL CACHE REFILL ENGINE TESTS PASSED!
-$finish called at time : 91 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_engine.sv" Line 163
+TEST 1 PASSED: Way 0 tag, valid bit and data installed
+TEST 2 PASSED: Installed Way 0 produces a cache hit
+TEST 3 PASSED: Way 1 selected as next victim
+TEST 4 PASSED: Way 1 installed independently
+TEST 5 PASSED: Way 0 preserved after Way 1 install
+TEST 6 PASSED: Installed Way 1 produces a cache hit
+TEST 7 PASSED: Way 0 selected as next victim
+ALL CACHE REFILL INTEGRATION TESTS PASSED!
+$finish called at time : 61 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_integration.sv" Line 268

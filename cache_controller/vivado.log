@@ -132,3 +132,102 @@ INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2025.2/Vivado/data/ip'.
 open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:09 . Memory (MB): peak = 1659.871 ; gain = 195.258
+close [ open C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_engine.v w ]
+add_files C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_engine.v
+export_ip_user_files -of_objects  [get_files C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_engine.v] -no_script -reset -force -quiet
+remove_files  C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_engine.v
+close [ open C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_engine.sv w ]
+add_files C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_engine.sv
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_engine.sv w ]
+add_files -fileset sim_1 C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_engine.sv
+set_property top cache_refill_engine [current_fileset]
+set_property top tb_cache_refill_engine [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sim_1\new\tb_cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ayesha.javaid\git\rtl-cache-controller\cache_controller\cache_controller.srcs\sources_1\new\cache_refill_engine.sv:]
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Thu Dec 17 16:38:15 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_cache_refill_engine'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/AMDDesignTools/2025.2/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_cache_refill_engine' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-100] Fetching design files from 'sources_1'...(this may take a while)...
+INFO: [USF-XSim-101] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj tb_cache_refill_engine_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sources_1/new/cache_refill_engine.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_refill_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_engine.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cache_refill_engine
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_engine_behav xil_defaultlib.tb_cache_refill_engine xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cache_refill_engine_behav xil_defaultlib.tb_cache_refill_engine xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.cache_refill_engine
+Compiling module xil_defaultlib.tb_cache_refill_engine
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_cache_refill_engine_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '5' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_cache_refill_engine_behav -key {Behavioral:sim_1:Functional:tb_cache_refill_engine} -tclbatch {tb_cache_refill_engine.tcl} -view {C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/tb_cache_lookup_datapath_behav.wcfg
+WARNING: Simulation object /tb_cache_lookup_datapath/clk was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/rst was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/lookup_address was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_enable was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_way was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/tag_write_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/requested_tag was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/set_index was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/word_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/byte_offset was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way0 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/hit_way1 was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_hit was not found in the design.
+WARNING: Simulation object /tb_cache_lookup_datapath/cache_miss was not found in the design.
+source tb_cache_refill_engine.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+TEST 1 PASSED: Request address aligned correctly
+TEST 2 PASSED: Request held during memory stall
+TEST 3 PASSED: Engine waiting for memory response
+TEST 4 PASSED: Refill data and address captured
+TEST 5 PASSED: Engine returned to idle
+ALL CACHE REFILL ENGINE TESTS PASSED!
+$finish called at time : 91 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_engine.sv" Line 163
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_cache_refill_engine_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:13 . Memory (MB): peak = 1699.559 ; gain = 34.887
