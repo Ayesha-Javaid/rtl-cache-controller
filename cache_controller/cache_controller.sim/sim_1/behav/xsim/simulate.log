@@ -1,15 +1,8 @@
 Time resolution is 1 ps
-TEST 1A PASSED: CPU address captured
-TEST 1B PASSED: Way 0 access updates LRU
-TEST 1C PASSED: Hit response generated
-TEST 2A PASSED: Cache miss detected
-TEST 2B PASSED: Invalid Way 1 selected
-TEST 2C PASSED: Refilled Way 1 updates LRU
-TEST 2D PASSED: Miss request completed
-TEST 3A PASSED: Full-set miss detected
-TEST 3B PASSED: LRU selects Way 0
-TEST 3C PASSED: Eviction/refill request completed
-----------------------------------------
-ALL CACHE CONTROLLER TESTS PASSED!
-----------------------------------------
-$finish called at time : 136 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_controller.sv" Line 270
+TEST 1 PASSED: Request address aligned correctly
+TEST 2 PASSED: Request held during memory stall
+TEST 3 PASSED: Engine waiting for memory response
+TEST 4 PASSED: Refill data and address captured
+TEST 5 PASSED: Engine returned to idle
+ALL CACHE REFILL ENGINE TESTS PASSED!
+$finish called at time : 91 ns : File "C:/Users/ayesha.javaid/git/rtl-cache-controller/cache_controller/cache_controller.srcs/sim_1/new/tb_cache_refill_engine.sv" Line 163
